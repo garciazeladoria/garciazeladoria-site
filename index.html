@@ -746,13 +746,9 @@
 <style>
 .wa-float{position:fixed;right:22px;bottom:22px;z-index:9999;display:flex;align-items:center;gap:10px;text-decoration:none;font-family:inherit}
 .wa-float .wa-label{background:#ffffff;color:#075e54;font-size:14px;font-weight:700;padding:9px 14px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.28)}
-.wa-float .wa-btn{position:relative;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35);animation:wa-balanco 3s ease-in-out infinite}
+.wa-float .wa-btn{position:relative;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .wa-float .wa-btn svg{width:32px;height:32px;fill:#ffffff}
-.wa-float .wa-btn::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:wa-pulso 3s ease-out infinite}
-@keyframes wa-balanco{0%,55%,100%{transform:translateY(0)}62%{transform:translateY(-12px)}70%{transform:translateY(0)}77%{transform:translateY(-7px)}84%{transform:translateY(0)}}
-@keyframes wa-pulso{0%,55%{transform:scale(1);opacity:.7}85%,100%{transform:scale(1.55);opacity:0}}
 @media (max-width:640px){.wa-float .wa-label{display:none}.wa-float{right:16px;bottom:16px}}
-@media (prefers-reduced-motion:reduce){.wa-float .wa-btn,.wa-float .wa-btn::after{animation:none}}
 </style>
 <a class="wa-float" href="https://wa.me/5551984338133?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Garcia%20Zeladoria%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Pedir orçamento pelo WhatsApp">
   <span class="wa-label">Pedir orçamento</span>
