@@ -503,7 +503,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false">Sou de uma administradora. Como cadastro a Garcia como fornecedora?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
-          <div class="faq-a"><p>É só chamar no WhatsApp (51) 98433-8133 ou pelo e-mail garciaservicezeladoria@gmail.com e pedir nossa carta de apresentação. Enviamos a apresentação completa da empresa, com serviços e referências, para o setor de orçamentos ou cadastro de fornecedores.</p></div>
+          <div class="faq-a"><p>É só chamar no WhatsApp (51) 98433-8133 ou pelo e-mail contato@garciazeladoria.com.br e pedir nossa carta de apresentação. Enviamos a apresentação completa da empresa, com serviços e referências, para o setor de orçamentos ou cadastro de fornecedores.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false">Como peço um orçamento?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></button>
@@ -578,7 +578,7 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
               Enviar pelo WhatsApp
             </button>
-            <a class="btn btn-ghost" id="emailBtn" href="mailto:garciaservicezeladoria@gmail.com?subject=Pedido%20de%20or%C3%A7amento%20%E2%80%94%20site%20Garcia%20Zeladoria">Enviar por e-mail</a>
+            <a class="btn btn-ghost" id="emailBtn" href="mailto:contato@garciazeladoria.com.br?subject=Pedido%20de%20or%C3%A7amento%20%E2%80%94%20site%20Garcia%20Zeladoria">Enviar por e-mail</a>
           </div>
           <p class="form-msg" id="formMsg" role="status"></p>
         </form>
@@ -597,7 +597,7 @@
             <span class="c-ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
             <div style="min-width:0">
               <p class="k">E-mail</p>
-              <p class="v v-email"><a href="mailto:garciaservicezeladoria@gmail.com">garciaservicezeladoria@<wbr />gmail.com</a></p>
+              <p class="v v-email"><a href="mailto:contato@garciazeladoria.com.br">contato@<wbr />garciazeladoria.com.br</a></p>
               <p class="s">Para cartas de apresentação e cadastros</p>
             </div>
             <button class="copy-btn" id="copyEmail" type="button">Copiar</button>
@@ -643,7 +643,7 @@
       </nav>
     </div>
     <p class="small">Garcia Zeladoria · Porto Alegre, RS · Desde 2023<br />
-    WhatsApp (51) 98433-8133 · garciaservicezeladoria@gmail.com · Instagram @garciaservice.zeladoria<br />
+    WhatsApp (51) 98433-8133 · contato@garciazeladoria.com.br · Instagram @garciaservice.zeladoria<br />
     © <span id="year">2026</span> Garcia Service. Todos os direitos reservados.</p>
   </div>
 </footer>
@@ -715,7 +715,7 @@
   function refreshEmailLink(){
     var subject = encodeURIComponent('Pedido de orçamento — site Garcia Zeladoria');
     var body = encodeURIComponent(buildMessage());
-    emailBtn.setAttribute('href', 'mailto:garciaservicezeladoria@gmail.com?subject=' + subject + '&body=' + body);
+    emailBtn.setAttribute('href', 'mailto:contato@garciazeladoria.com.br?subject=' + subject + '&body=' + body);
   }
   form.addEventListener('input', refreshEmailLink);
   emailBtn.addEventListener('click', refreshEmailLink);
@@ -726,7 +726,7 @@
   // Copiar e-mail
   var copyBtn = document.getElementById('copyEmail');
   copyBtn.addEventListener('click', function(){
-    var email = 'garciaservicezeladoria@gmail.com';
+    var email = 'contato@garciazeladoria.com.br';
     function done(){ copyBtn.textContent = 'Copiado!'; setTimeout(function(){ copyBtn.textContent = 'Copiar'; }, 2200); }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(email).then(done).catch(function(){ fallback(); });
